@@ -1,0 +1,792 @@
+{
+ "schema": 1,
+ "rev": 1,
+ "channels": [
+  {
+   "id": "vtv1",
+   "name": "VTV1",
+   "group": "Quốc gia",
+   "sources": [
+    {
+     "url": "https://1011154949.vnns.net/CDN-FPT02/VTV1-HD-1080p/playlist.m3u8",
+     "name": "FPT",
+     "h": 1080,
+     "kbps": 2200,
+     "direct": true
+    },
+    {
+     "url": "https://dethich.pw/vtv1/index.m3u8",
+     "name": "VieON",
+     "h": 1080,
+     "kbps": 3500,
+     "penalty": 8,
+     "direct": true
+    }
+   ],
+   "pages": [
+    [
+     "TV360",
+     "https://tv360.vn/tv/vtv1?ch=2"
+    ]
+   ]
+  },
+  {
+   "id": "vtv2",
+   "name": "VTV2",
+   "group": "Quốc gia",
+   "sources": [
+    {
+     "url": "https://1011154949.vnns.net/CDN-FPT02/VTV2-HD-1080p/playlist.m3u8",
+     "name": "FPT",
+     "h": 1080,
+     "kbps": 2200,
+     "direct": true
+    },
+    {
+     "url": "https://dethich.pw/vtv2/index.m3u8",
+     "name": "VieON",
+     "h": 1080,
+     "kbps": 3500,
+     "penalty": 8,
+     "direct": true
+    }
+   ],
+   "pages": [
+    [
+     "VTVgo",
+     "https://vtvgo.vn/channel/vtv2"
+    ]
+   ]
+  },
+  {
+   "id": "vtv3",
+   "name": "VTV3",
+   "group": "Quốc gia",
+   "sources": [
+    {
+     "url": "https://1011154949.vnns.net/CDN-FPT02/VTV3-HD-1080p/playlist.m3u8",
+     "name": "FPT",
+     "h": 1080,
+     "kbps": 2200,
+     "direct": true
+    },
+    {
+     "url": "https://dethich.pw/vtv3/index.m3u8",
+     "name": "VieON",
+     "h": 1080,
+     "kbps": 3500,
+     "penalty": 8,
+     "direct": true
+    }
+   ],
+   "pages": [
+    [
+     "VTVgo",
+     "https://vtvgo.vn/channel/vtv3"
+    ]
+   ]
+  },
+  {
+   "id": "htv7",
+   "name": "HTV7",
+   "group": "TP. Hồ Chí Minh",
+   "sources": [
+    {
+     "url": "https://1011154949.vnns.net/CDN-FPT02/HTV7-HD-1080p/playlist.m3u8",
+     "name": "FPT",
+     "h": 1080,
+     "kbps": 3200,
+     "direct": true
+    },
+    {
+     "url": "https://dethich.pw/htv7/index.m3u8",
+     "name": "VieON",
+     "h": 1080,
+     "kbps": 3500,
+     "penalty": 8,
+     "direct": true
+    }
+   ],
+   "pages": [
+    [
+     "TV360",
+     "https://tv360.vn/tv/htv7-hd?ch=193"
+    ]
+   ]
+  },
+  {
+   "id": "htv9",
+   "name": "HTV9",
+   "group": "TP. Hồ Chí Minh",
+   "sources": [
+    {
+     "url": "https://1011154949.vnns.net/CDN-FPT02/HTV9-HD-1080p/playlist.m3u8",
+     "name": "FPT",
+     "h": 1080,
+     "kbps": 3700,
+     "direct": true
+    },
+    {
+     "url": "https://dethich.pw/htv9/index.m3u8",
+     "name": "VieON",
+     "h": 1080,
+     "kbps": 3500,
+     "penalty": 8,
+     "direct": true
+    }
+   ],
+   "pages": [
+    [
+     "VTVgo",
+     "https://vtvgo.vn/channel/truyen-hinh-htv9"
+    ]
+   ]
+  },
+  {
+   "id": "thvl1",
+   "name": "THVL1",
+   "group": "Vĩnh Long",
+   "sources": [
+    {
+     "url": "https://1011154949.vnns.net/CDN-FPT02/THVL1-HD-1080p/playlist.m3u8",
+     "name": "FPT",
+     "h": 1080,
+     "kbps": 2200,
+     "direct": true
+    },
+    {
+     "url": "https://dethich.pw/thvl1/index.m3u8",
+     "name": "VieON",
+     "h": 1080,
+     "kbps": 3500,
+     "penalty": 8,
+     "direct": true
+    }
+   ],
+   "pages": [
+    [
+     "VTVgo",
+     "https://vtvgo.vn/channel/truyen-hinh-vinh-long-1"
+    ]
+   ]
+  },
+  {
+   "id": "thvl2",
+   "name": "THVL2",
+   "group": "Vĩnh Long",
+   "sources": [
+    {
+     "url": "https://1011154949.vnns.net/CDN-FPT02/THVL2-HD-1080p/playlist.m3u8",
+     "name": "FPT",
+     "h": 1080,
+     "kbps": 2200,
+     "direct": true
+    },
+    {
+     "url": "https://dethich.pw/thvl2/index.m3u8",
+     "name": "VieON",
+     "h": 1080,
+     "kbps": 3500,
+     "penalty": 8,
+     "direct": true
+    }
+   ],
+   "pages": [
+    [
+     "TV360",
+     "https://tv360.vn/tv/vinh-long-2?ch=26"
+    ]
+   ]
+  },
+  {
+   "id": "THTPCT",
+   "name": "Cần Thơ 1",
+   "group": "Địa phương",
+   "sources": [
+    {
+     "url": "https://cdn.canthotv.vn/CT1/ngrp:cantho1_all/playlist.m3u8",
+     "name": "Đài Cần Thơ",
+     "h": 1080,
+     "kbps": 3200
+    },
+    {
+     "url": "https://live.canthotv.vn/live/tv/chunklist.m3u8",
+     "name": "Đài Cần Thơ 2",
+     "h": 720,
+     "kbps": 2500
+    }
+   ],
+   "pages": [
+    [
+     "VTVgo",
+     "https://vtvgo.vn/channel/truyen-hinh-can-tho-1"
+    ]
+   ]
+  },
+  {
+   "id": "THĐT",
+   "name": "Đồng Tháp 1",
+   "group": "Địa phương",
+   "sources": [
+    {
+     "url": "https://618b88f69e53b.streamlock.net/THDT/thdttv/playlist.m3u8",
+     "name": "Đài Đồng Tháp",
+     "h": 720,
+     "kbps": 2800
+    },
+    {
+     "url": "https://liveh34.vtvprime.vn/hls/DONGTHAPTV/index.m3u8",
+     "name": "VTVcab",
+     "h": 720,
+     "kbps": 2200
+    }
+   ],
+   "pages": [
+    [
+     "VTVgo",
+     "https://vtvgo.vn/channel/truyen-hinh-dong-thap-1"
+    ]
+   ]
+  },
+  {
+   "id": "LSTV",
+   "name": "Lạng Sơn",
+   "group": "Địa phương",
+   "sources": [
+    {
+     "url": "https://live.mediatech.vn/live/285c78da0c246524c90917842f8de03bd21/playlist.m3u8",
+     "name": "MediaTech",
+     "h": 1080,
+     "kbps": 3000
+    },
+    {
+     "url": "https://stream.langsontv.vn/live/285c78da0c246524c90917842f8de03bd21/playlist.m3u8",
+     "name": "Đài Lạng Sơn",
+     "h": 1080,
+     "kbps": 3000
+    }
+   ],
+   "pages": [
+    [
+     "VTVgo",
+     "https://vtvgo.vn/channel/truyen-hinh-lang-son"
+    ]
+   ]
+  },
+  {
+   "id": "TN",
+   "name": "Thái Nguyên",
+   "group": "Địa phương",
+   "sources": [
+    {
+     "url": "https://streaming.thainguyentv.vn/hls/livestream.m3u8",
+     "name": "Đài Thái Nguyên",
+     "h": 720,
+     "kbps": 4000
+    }
+   ],
+   "pages": [
+    [
+     "VTVgo",
+     "https://vtvgo.vn/channel/truyen-hinh-thai-nguyen"
+    ],
+    [
+     "TV360",
+     "https://tv360.vn/tv/thai-nguyen?ch=88"
+    ]
+   ]
+  },
+  {
+   "id": "CT2",
+   "name": "Cần Thơ 2",
+   "group": "Địa phương",
+   "sources": [
+    {
+     "url": "https://cdn.canthotv.vn/CT2/ngrp:cantho2_all/playlist.m3u8",
+     "name": "Đài Cần Thơ",
+     "h": 1080,
+     "kbps": 4700
+    },
+    {
+     "url": "https://live.canthotv.vn/cs2/live.stream/playlist.m3u8",
+     "name": "Đài Cần Thơ 2",
+     "h": 720,
+     "kbps": 2500
+    }
+   ],
+   "pages": [
+    [
+     "TV360",
+     "https://tv360.vn/tv/can-tho-2?ch=61"
+    ]
+   ]
+  },
+  {
+   "id": "CT3",
+   "name": "Cần Thơ 3",
+   "group": "Địa phương",
+   "sources": [
+    {
+     "url": "https://cdn.canthotv.vn/CT3/ngrp:cantho3_all/playlist.m3u8",
+     "name": "Đài Cần Thơ",
+     "h": 1080,
+     "kbps": 3700
+    },
+    {
+     "url": "https://live.canthotv.vn/cs3/tv/chunklist.m3u8",
+     "name": "Đài Cần Thơ 2",
+     "h": 720,
+     "kbps": 2500
+    }
+   ],
+   "pages": [
+    [
+     "TV360",
+     "https://tv360.vn/tv/can-tho-3?ch=84"
+    ]
+   ]
+  },
+  {
+   "id": "H1",
+   "name": "Hà Nội 1",
+   "group": "Địa phương",
+   "sources": [
+    {
+     "url": "https://liveh34.vtvprime.vn/hls/HANOI1TV/index.m3u8",
+     "name": "VTVcab",
+     "h": 720,
+     "kbps": 2100
+    }
+   ],
+   "pages": [
+    [
+     "VTVgo",
+     "https://vtvgo.vn/channel/truyen-hinh-ha-noi-1"
+    ],
+    [
+     "TV360",
+     "https://tv360.vn/tv/ha-noi-1?ch=33"
+    ]
+   ]
+  },
+  {
+   "id": "DNTV1",
+   "name": "Đà Nẵng 1",
+   "group": "Địa phương",
+   "sources": [
+    {
+     "url": "https://live.mediatech.vn/live/285b59a111d76974225a8e3004bfc31a509/playlist.m3u8",
+     "name": "MediaTech",
+     "h": 1080,
+     "kbps": 4300
+    }
+   ],
+   "pages": [
+    [
+     "VTVgo",
+     "https://vtvgo.vn/channel/truyen-hinh-da-nang-1"
+    ],
+    [
+     "TV360",
+     "https://tv360.vn/tv/da-nang-1?ch=49"
+    ]
+   ]
+  },
+  {
+   "id": "NTV",
+   "name": "Nghệ An",
+   "group": "Địa phương",
+   "sources": [
+    {
+     "url": "https://live.mediatech.vn/live/2859591eef2e92249b682db021f4247c364/playlist.m3u8",
+     "name": "MediaTech",
+     "h": 1080,
+     "kbps": 2600
+    },
+    {
+     "url": "https://67tz1gnwrvxic.cmccdn.net/hls/NGHEANTV/03.m3u8",
+     "name": "CMC",
+     "h": 720,
+     "kbps": 2100
+    }
+   ],
+   "pages": [
+    [
+     "VTVgo",
+     "https://vtvgo.vn/channel/truyen-hinh-nghe-an"
+    ]
+   ]
+  },
+  {
+   "id": "DRT",
+   "name": "Đắk Lắk",
+   "group": "Địa phương",
+   "sources": [
+    {
+     "url": "https://live.mediatech.vn/live/285a27750861b964c27af22091662a74f2f/playlist.m3u8",
+     "name": "MediaTech",
+     "h": 1080,
+     "kbps": 5200
+    },
+    {
+     "url": "https://cdn.drt.vn/live/285a27750861b964c27af22091662a74f2f/playlist.m3u8",
+     "name": "Đài Đắk Lắk",
+     "h": 1080,
+     "kbps": 5200
+    }
+   ],
+   "pages": [
+    [
+     "TV360",
+     "https://tv360.vn/tv/dak-lak?ch=51"
+    ]
+   ]
+  },
+  {
+   "id": "ĐTV",
+   "name": "Điện Biên",
+   "group": "Địa phương",
+   "sources": [
+    {
+     "url": "https://live.mediatech.vn/live/2855dfeccb7f49a41a2b0441b3bfeda413c/playlist.m3u8",
+     "name": "MediaTech",
+     "h": 1080,
+     "kbps": 11000
+    },
+    {
+     "url": "https://vtvgolive-ott4.vtvdigital.vn/live/dbientv/playlist.m3u8",
+     "name": "VTVgo",
+     "h": 720,
+     "kbps": 1400
+    }
+   ],
+   "pages": [
+    [
+     "VTVgo",
+     "https://vtvgo.vn/channel/truyen-hinh-dien-bien"
+    ]
+   ]
+  },
+  {
+   "id": "THLC",
+   "name": "Lào Cai",
+   "group": "Địa phương",
+   "sources": [
+    {
+     "url": "https://live.baolaocai.vn/channel2/stream.m3u8",
+     "name": "Báo Lào Cai",
+     "h": 1080,
+     "kbps": 3300
+    }
+   ],
+   "pages": [
+    [
+     "VTVgo",
+     "https://vtvgo.vn/channel/truyen-hinh-lao-cai"
+    ],
+    [
+     "TV360",
+     "https://tv360.vn/tv/lao-cai?ch=71"
+    ]
+   ]
+  },
+  {
+   "id": "ANTV",
+   "name": "An ninh TV",
+   "group": "An ninh",
+   "sources": [
+    {
+     "url": "https://liveh12.vtvprime.vn/hls/ANNINHTV/index.m3u8",
+     "name": "VTVcab",
+     "h": 1080,
+     "kbps": 3100
+    },
+    {
+     "url": "https://1011154949.vnns.net/CDN-FPT02/ANTV-HD-1080p/playlist.m3u8",
+     "name": "FPT",
+     "h": 1080,
+     "kbps": 2200,
+     "direct": true
+    }
+   ],
+   "pages": [
+    [
+     "TV360",
+     "https://tv360.vn/tv/antv?ch=20"
+    ]
+   ]
+  },
+  {
+   "id": "QPVN",
+   "name": "Quốc phòng VN",
+   "group": "Quốc phòng",
+   "sources": [
+    {
+     "url": "https://qpvn.vn/live/qpvn/master.m3u8",
+     "name": "Đài QPVN",
+     "h": 1080,
+     "kbps": 5000
+    },
+    {
+     "url": "https://liveh12.vtvprime.vn/hls/QPTV/index.m3u8",
+     "name": "VTVcab",
+     "h": 540,
+     "kbps": 1400
+    }
+   ],
+   "pages": [
+    [
+     "TV360",
+     "https://tv360.vn/tv/qpvn-hd?ch=19"
+    ]
+   ]
+  },
+  {
+   "id": "htv2",
+   "name": "HTV2",
+   "group": "TP. Hồ Chí Minh",
+   "sources": [
+    {
+     "url": "https://1011154949.vnns.net/CDN-FPT02/HTV2-HD-1080p/playlist.m3u8",
+     "name": "FPT",
+     "h": 720,
+     "kbps": 2050,
+     "direct": true
+    },
+    {
+     "url": "https://dethich.pw/htv2/index.m3u8",
+     "name": "VieON",
+     "h": 1080,
+     "kbps": 3500,
+     "penalty": 35,
+     "direct": true
+    }
+   ],
+   "pages": [
+    [
+     "TV360",
+     "https://tv360.vn/tv/htv2?ch=191"
+    ]
+   ]
+  },
+  {
+   "id": "vtv9",
+   "name": "VTV9",
+   "group": "Quốc gia",
+   "sources": [
+    {
+     "url": "https://dethich.pw/vtv9/index.m3u8",
+     "name": "VieON",
+     "h": 1080,
+     "kbps": 3500,
+     "penalty": 8,
+     "direct": true
+    }
+   ],
+   "pages": [
+    [
+     "VTVgo",
+     "https://vtvgo.vn/channel/vtv9"
+    ]
+   ]
+  },
+  {
+   "id": "vtv10",
+   "name": "VTV10",
+   "group": "Quốc gia",
+   "sources": [
+    {
+     "url": "https://dethich.pw/vtv10/index.m3u8",
+     "name": "VieON",
+     "h": 1080,
+     "kbps": 3500,
+     "penalty": 8,
+     "direct": true
+    }
+   ],
+   "pages": [
+    [
+     "VTVgo",
+     "https://vtvgo.vn/channel/vtv10"
+    ]
+   ]
+  },
+  {
+   "id": "thvl3",
+   "name": "THVL3",
+   "group": "Vĩnh Long",
+   "sources": [
+    {
+     "url": "https://dethich.pw/thvl3/index.m3u8",
+     "name": "VieON",
+     "h": 1080,
+     "kbps": 3500,
+     "penalty": 8,
+     "direct": true
+    }
+   ],
+   "pages": [
+    [
+     "TV360",
+     "https://tv360.vn/tv/vinh-long-3?ch=219"
+    ]
+   ]
+  },
+  {
+   "id": "thvl4",
+   "name": "THVL4",
+   "group": "Vĩnh Long",
+   "sources": [
+    {
+     "url": "https://dethich.pw/thvl4/index.m3u8",
+     "name": "VieON",
+     "h": 1080,
+     "kbps": 3500,
+     "penalty": 8,
+     "direct": true
+    }
+   ],
+   "pages": [
+    [
+     "TV360",
+     "https://tv360.vn/tv/vinh-long-4?ch=220"
+    ]
+   ]
+  },
+  {
+   "id": "angiang1",
+   "name": "An Giang 1",
+   "group": "Địa phương",
+   "sources": [
+    {
+     "url": "https://liveh34.vtvprime.vn/hls/ANGIANGTV/index.m3u8",
+     "name": "VTVcab",
+     "h": 720,
+     "kbps": 2200
+    },
+    {
+     "url": "https://luuchieu.truyenhinhso.vn/media/live/EC0F7C1B237EB60327827853/index.m3u8",
+     "name": "Truyền hình số",
+     "h": 576,
+     "kbps": 830
+    }
+   ],
+   "pages": [
+    [
+     "TV360",
+     "https://tv360.vn/tv/an-giang-1?ch=66"
+    ]
+   ]
+  },
+  {
+   "id": "camau",
+   "name": "Cà Mau",
+   "group": "Địa phương",
+   "sources": [
+    {
+     "url": "https://1011154949.vnns.net/CDN-FPT02/CAMAU-HD-1080p/playlist.m3u8",
+     "name": "FPT",
+     "h": 1080,
+     "kbps": 2200,
+     "direct": true
+    },
+    {
+     "url": "https://tv.ctvcamau.vn/live/tv/tv.m3u8",
+     "name": "Đài Cà Mau",
+     "h": 720,
+     "kbps": 3100,
+     "direct": true
+    }
+   ],
+   "pages": [
+    [
+     "TV360",
+     "https://tv360.vn/tv/ca-mau?ch=46"
+    ]
+   ]
+  },
+  {
+   "id": "tayninh",
+   "name": "Tây Ninh",
+   "group": "Địa phương",
+   "sources": [
+    {
+     "url": "https://live.mediatech.vn/live/2851dc2c9af68834814a89e61db0faee561/playlist.m3u8",
+     "name": "MediaTech",
+     "h": 720,
+     "kbps": 2500
+    },
+    {
+     "url": "https://dethich.pw/tayninh/index.m3u8",
+     "name": "VieON",
+     "h": 720,
+     "kbps": 2500,
+     "penalty": 8,
+     "direct": true
+    }
+   ],
+   "pages": [
+    [
+     "VTVgo",
+     "https://vtvgo.vn/channel/truyen-hinh-tay-ninh-1"
+    ]
+   ]
+  },
+  {
+   "id": "htvcthuanviet",
+   "name": "HTVC Thuần Việt",
+   "group": "TP. Hồ Chí Minh",
+   "sources": [
+    {
+     "url": "https://1011154949.vnns.net/CDN-FPT02/HTVC-THUANVIET-HD-1080p/playlist.m3u8",
+     "name": "FPT",
+     "h": 1080,
+     "kbps": 2200,
+     "direct": true
+    },
+    {
+     "url": "https://dethich.pw/htvcthuanviet/index.m3u8",
+     "name": "VieON",
+     "h": 720,
+     "kbps": 1900,
+     "penalty": 8,
+     "direct": true
+    }
+   ],
+   "pages": [
+    [
+     "TV360",
+     "https://tv360.vn/tv/htvc-thuan-viet?ch=13"
+    ]
+   ]
+  },
+  {
+   "id": "htvcgiadinh",
+   "name": "HTVC Gia Đình",
+   "group": "TP. Hồ Chí Minh",
+   "sources": [
+    {
+     "url": "https://1011154949.vnns.net/CDN-FPT02/HTVC-GIADINH-HD-1080p/playlist.m3u8",
+     "name": "FPT",
+     "h": 1080,
+     "kbps": 2000,
+     "direct": true
+    },
+    {
+     "url": "https://dethich.pw/htvcgiadinh/index.m3u8",
+     "name": "VieON",
+     "h": 720,
+     "kbps": 1900,
+     "penalty": 8,
+     "direct": true
+    }
+   ],
+   "pages": [
+    [
+     "TV360",
+     "https://tv360.vn/tv/htvc-gia-dinh?ch=11"
+    ]
+   ]
+  }
+ ]
+}
